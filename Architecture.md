@@ -12,7 +12,7 @@
 
 ## High-level Context view
 Here is a sample view:
-![sample image](../blob/main/Artifacts/sample-image.png)
+![sample image](blob/main/Artifacts/sample-image.png)
 
 ## Container view
 
