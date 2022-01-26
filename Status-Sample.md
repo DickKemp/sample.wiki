@@ -9,7 +9,9 @@ Major Project Feature % completed to date
 - Integration of authentication with platform 10%
 - Full CI/CD implementation to AWS 60%
 - Usability testing 0%
+
 ##Current Project Status:  GREEN / AMBER / RED 
+
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
 ##Team Status Summary:
