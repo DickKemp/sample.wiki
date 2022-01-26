@@ -1,5 +1,5 @@
-SSW 695 Project Status Update:   BIG BEN 
-Date:  2/20/2020
+# Project Status Update:   BIG BEN 
+## Date:  2/20/2020
 Major Project Feature Summary Table:
 Major Project Feature % completed 
 to date
