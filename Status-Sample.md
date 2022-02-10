@@ -34,11 +34,11 @@ main goal is to finish the get the time feature.
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
 
 * **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-* **Next week:** compete the testing pipeline 
+     **Next week:** compete the testing pipeline 
 
 
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-* **Next week:** be able to run one full performance test
+     **Next week:** be able to run one full performance test
 
 
 
