@@ -1,7 +1,8 @@
-# Sprint Plan
 
-# Mid-sprint status
-
-# Sprint Status
+# [[ Sprint 1 mid-sprint status ]]
 
 [[ Status Sample ]]
+# Sprint Status
+
+
+
