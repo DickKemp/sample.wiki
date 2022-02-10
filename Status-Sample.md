@@ -10,7 +10,7 @@ Major Project Feature % completed to date
 - Full CI/CD implementation to AWS 60%
 - Usability testing 0%
 
-## Current Project Status:  GREEN / AMBER / RED 
+## Current Project Status:   <span style="color:green">GREEN</span> / <span style="color:amber">AMBER</span>/ <span style="color:red">RED</span>
 
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
