@@ -1,7 +1,7 @@
 # Project Status Update:   BIG BEN 
 ## Date:  2/20/2020
 ## Major Project Feature Summary:
-Major Project Feature % completed to date
+**Major Project Feature % completed to date**
 - Getting the time module 50%
 - Time reporting dashboard 40%
 - Prediction Module 15%
@@ -10,8 +10,7 @@ Major Project Feature % completed to date
 - Full CI/CD implementation to AWS 60%
 - Usability testing 0%
 
-## Current Project Status:   <span style="color:green">GREEN</span> / <span style="color:amber">AMBER</span>/ <span style="color:red">RED</span>
-
+## Current Project Status:   GREEN / AMBER / RED
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
 ##Team Status Summary:
