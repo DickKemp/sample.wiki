@@ -23,27 +23,21 @@ trouble deploying the app using the automated tool that we planned to use.    Th
 week Chai will be trying to resolve those issues. 
 
 ## Individual Team Member Status:
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
 
 * **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
+> * compete the testing pipeline 
+
 
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
- 
+> * be able to run one full performance test
 
 ## Team Goals for the upcoming week: 
 
 We want to resolve the technical issue with the deployment tool.  Other than that our 
 main goal is to finish the get the time feature.   
 
-## Team member activities table for the upcoming week:
-_For each team member, describe planned activities for this upcoming week_
-
-* **Frank**: compete the testing pipeline 
-
-* **Chai**: be able to run one full performance test
-
-
-
-## Team Activities:
+## Past week team activities:
 
 Description of activities in past week and who was involved
 
