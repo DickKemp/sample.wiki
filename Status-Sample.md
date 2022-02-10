@@ -3,6 +3,8 @@
 ## Date:  2/20/2022
 ## Major Project Feature Summary:
 
+***
+
 **Major Project Feature % completed to date**
 - Getting the time module 50%
 - Time reporting dashboard 40%
@@ -17,11 +19,21 @@
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
 
+***
+
 ## Team Status Summary:
 We are making good progress in figuring out how to blah blah blah.  We are having 
 trouble deploying the app using the automated tool that we planned to use.    This 
 week Chai will be trying to resolve those issues. 
 
+## Team Goals for the upcoming week: 
+
+We want to resolve the technical issue with the deployment tool.  Other than that our 
+main goal is to finish the get the time feature.  
+
+
+***
+ 
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
 
@@ -32,10 +44,9 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
 > * be able to run one full performance test
 
-## Team Goals for the upcoming week: 
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.   
+
+***
 
 ## Past week team activities:
 
