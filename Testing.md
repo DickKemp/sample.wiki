@@ -1,7 +1,7 @@
 # Overview
 describe high-level scope of testing
 
-# Testing Plan
+# Testing Plans
 provide details of testing plan
 
 # Testing results
