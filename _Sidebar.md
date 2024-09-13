@@ -8,8 +8,8 @@
 * [Automation](../wiki/automation)
 
 ### Testing
-* [Test Plans](../wiki/testing-plans)
-* [Results](../wiki/testing-results)
+* [Testing Plans](../wiki/testing-plans)
+* [Testing Results](../wiki/testing-results)
 
 ### Status
 
