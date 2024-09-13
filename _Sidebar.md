@@ -1,6 +1,6 @@
-[Project Overview](../wiki)
-
-[Major Features](../features)
+<< replace this with the name of your project >>
+* [Project Overview](../wiki)
+* [Major Features](../features)
 
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
