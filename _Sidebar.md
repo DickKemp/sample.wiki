@@ -1,6 +1,9 @@
-### Replace with Project Name 
+### Replace this with the project name 
 * [Project Overview](../wiki)
+
+### Requirements
 * [Major Features](../wiki/features)
+* [Prototypes](../wiki/prototypes)
 
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
