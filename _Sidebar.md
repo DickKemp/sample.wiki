@@ -1,4 +1,5 @@
-### [Project Home](../wiki)
+* [Project Overview](../wiki)
+* [Major Features](../features)
 
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
