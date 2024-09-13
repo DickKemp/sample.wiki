@@ -1,6 +1,6 @@
 hello
 
-![diagram](../sample/blob/main/Artifacts/sample-image.png)
+![diagram](../main/Artifacts/sample-image.png)
 
 Sample diagram
 
