@@ -1,4 +1,4 @@
-### <<project name>>
+### Replace with Project Name 
 * [Project Overview](../wiki)
 * [Major Features](../features)
 
