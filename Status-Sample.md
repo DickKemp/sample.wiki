@@ -5,11 +5,6 @@
 
 **Major Project Feature % completed to date**
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | Getting the time module | :green_circle: | 100% |
