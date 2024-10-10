@@ -13,12 +13,12 @@
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | Getting the time module | :green_circle: | 100% |
-| Time reporting dashboard | :yellow-circle: | 40% |
-| Prediction Module | :yellow-circle: | 15% |
-| Performance testing | :red-circle: | 0% |
-| Integration of authentication with platform | :yellow-circle: | 10% |
-| Full CI/CD implementation to AWS | :red-circle: | 0% |
-| Usability testing | :red-circle: | 0% |
+| Time reporting dashboard | :yellow_circle: | 40% |
+| Prediction Module | :yellow_circle: | 15% |
+| Performance testing | :red_circle: | 0% |
+| Integration of authentication with platform | :yellow_circle: | 10% |
+| Full CI/CD implementation to AWS | :red_circle: | 0% |
+| Usability testing | :red_circle: | 0% |
 
 ## Current Project Status:   _GREEN / AMBER / RED_
 
