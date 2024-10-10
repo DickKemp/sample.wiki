@@ -1,5 +1,9 @@
 # Project Status Update
-### End of Sprint N
+
+_remove any comments in this markdown file that are italicized._
+
+_below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
+### Mid of Sprint N
 ### Date:  9/20/2024
 ## Major Project Feature Summary:
 
@@ -16,7 +20,7 @@
 | Usability testing | :red_circle: | 0% |
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project_
+_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
