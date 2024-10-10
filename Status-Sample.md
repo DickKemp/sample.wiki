@@ -4,6 +4,7 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
+|:--|:--|:-- |
 | Feature | Status | Completion Percentage |
 | Getting the time module | Completed | 100% |
 | Time reporting dashboard | In Progress | 40% |
