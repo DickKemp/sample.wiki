@@ -4,13 +4,14 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+| Feature | Status | Completion Percentage |
+| Getting the time module | Completed | 100% |
+| Time reporting dashboard | In Progress | 40% |
+| Prediction Module | In Progress | 15% |
+| Performance testing | Pending | 0% |
+| Integration of authentication with platform | In Progress | 10% |
+| Full CI/CD implementation to AWS | Pending | 0% |
+| Usability testing | Pending | 0% |
 
 ## Current Project Status:   _GREEN / AMBER / RED_
 
@@ -31,7 +32,7 @@ main goal is to finish the get the time feature.
 
  
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
 * **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
      **Next week:** compete the testing pipeline 
