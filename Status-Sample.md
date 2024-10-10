@@ -12,8 +12,8 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Getting the time module | Completed | 100% |
-| Time reporting dashboard | In Progress | 40% |
+| Getting the time module | :green_circle: | 100% |
+| Time reporting dashboard | 🟡 | 40% |
 | Prediction Module | In Progress | 15% |
 | Performance testing | Pending | 0% |
 | Integration of authentication with platform | In Progress | 10% |
